@@ -1,0 +1,18 @@
+{
+  "name": "ShiftTrack - Shift Tracking",
+  "short_name": "ShiftTrack",
+  "description": "Track worker shifts, manage schedules, and generate reports",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#f9fafb",
+  "theme_color": "#2563eb",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
